@@ -2,7 +2,7 @@
 <package format="3">
   <name>auto_sound</name>
   <version>0.1.0</version>
-  <description>RViz2 straight-line car visualization example with a ROS2 node and pure logic component.</description>
+  <description>ROS 2 node that announces three-digit license plate numbers.</description>
   <maintainer email="user@example.com">user</maintainer>
   <license>Apache-2.0</license>
 
@@ -11,19 +11,10 @@
   <depend>rclcpp</depend>
   <depend>std_msgs</depend>
   <depend>ament_index_cpp</depend>
-  <depend>nav_msgs</depend>
-  <depend>geometry_msgs</depend>
-  <depend>visualization_msgs</depend>
-  <depend>tf2</depend>
-  <depend>tf2_ros</depend>
-  <depend>tf2_geometry_msgs</depend>
 
   <exec_depend>launch</exec_depend>
   <exec_depend>launch_ros</exec_depend>
   <exec_depend>ament_index_python</exec_depend>
-  <exec_depend>rviz2</exec_depend>
-
-  <test_depend>ament_cmake_gtest</test_depend>
 
   <export>
     <build_type>ament_cmake</build_type>
